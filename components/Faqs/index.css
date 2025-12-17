@@ -1,0 +1,23 @@
+.faq_Container {
+    background-color: #d7dae6;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.faq_content {
+    background-color: #ffff;
+    width: 80vw;
+    text-align: center;
+    color: #cb8805;
+    padding: 25px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
